@@ -28,6 +28,7 @@ README.md            стандартный README шаблона Vite
 ## Проблемы
 - `vite.config.ts` без `base` — на `https://finn013.github.io/calendar-web/` ассеты не найдутся.
 - Workflow пишет в ветку `gh-pages`, а Pages настроен как `workflow` из `main` — конфигурации не согласованы.
+- CI-деплой падает (проверено 2026-12-30): шаг Build, `vite build` → «error during build» (Vite 7 на Node 18 из workflow; Vite 7 требует Node 20.19+).
 - Весь YAML workflow сдвинут на 5 пробелов (валиден, но нестандартен).
 
 ## Связанные репозитории
